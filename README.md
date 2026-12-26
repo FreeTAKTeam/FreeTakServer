@@ -9,6 +9,8 @@
 >
 > My long-term intention is to rewrite FreeTAKServer in Rust. This is a future direction, not an active release commitment, and I am not announcing a delivery date.
 >
+> My main development effort today is [R3AKT](https://freetakteam.github.io/R3AKT/), which aims to be the spiritual successor of FTS, building on its original vision with expanded capabilities.
+>
 > Thank you to everyone who has contributed to FTS, used it, and taken the time to report issues over the years.
 >
 > See [maintainer notice #757](https://github.com/FreeTAKTeam/FreeTakServer/issues/757).
