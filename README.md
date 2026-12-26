@@ -1,5 +1,18 @@
 # FreeTAKServer [![Downloads](https://pepy.tech/badge/freetakserver)](https://pepy.tech/project/freetakserver) ![PyPI](https://img.shields.io/pypi/v/FreeTAKServer) ![GitHub release (latest by date)](https://img.shields.io/github/v/release/FreeTAKTeam/FreeTakServer)
 
+> [!WARNING]
+> **Maintainer notice (December 26, 2026): Python FTS status and future Rust rewrite**
+>
+> I want to clarify the current status of FreeTAKServer and its future direction.
+>
+> I no longer have the capacity or intention to maintain the existing Python implementation. It should therefore be regarded as legacy software. Users should not assume that the current releases will receive security patches, dependency updates, or other maintenance from me, and should assess the risks of continuing to operate them, particularly on Internet-facing systems.
+>
+> My long-term intention is to rewrite FreeTAKServer in Rust. This is a future direction, not an active release commitment, and I am not announcing a delivery date.
+>
+> Thank you to everyone who has contributed to FTS, used it, and taken the time to report issues over the years.
+>
+> See [maintainer notice #757](https://github.com/FreeTAKTeam/FreeTakServer/issues/757).
+
 <img src="https://user-images.githubusercontent.com/60719165/226138056-a2b1076c-fd4c-4488-b330-55e57f9ecc78.png" alt="the Parrot is not dead" width="300" height="300">
 
 
@@ -57,7 +70,7 @@ For documentation on installation and usage visit our [FreeTAKServer Documentati
 
 ## Community
 
-If you have any issues don't hesitate to [bring it up](https://github.com/FreeTAKTeam/FreeTakServer/issues), as FreeTAKServer is in continuous development.
+Issues can still be [reported](https://github.com/FreeTAKTeam/FreeTakServer/issues), but the Python implementation is legacy and maintenance is not assured. Please use [GitHub's private vulnerability reporting](https://github.com/FreeTAKTeam/FreeTakServer/security/advisories) for security reports.
 To discuss with the ATAK community you may use:
 
 - The [official FreeTakServer Discord](https://discord.gg/VSukyY5wfD)
@@ -66,14 +79,13 @@ To discuss with the ATAK community you may use:
 
 ## Project Status
 
-This code is currently in _Production Stage_.
-Check out our roadmap [@FreeTakServer#25](https://github.com/FreeTAKTeam/FreeTakServer/issues/25) to see what is planned
+The Python implementation is legacy software and is no longer actively maintained by the original maintainer. The [historical roadmap #25](https://github.com/FreeTAKTeam/FreeTakServer/issues/25) records earlier plans; see the maintenance notice above for the future direction.
 Also subscribe to this feed to be automatically informed about PIP new versions:
 <https://pypi.org/rss/project/freetakserver/releases.xml>
 
 ### Public instance
 
-We support a public instance of FTS.
+Historical public-instance information follows; current availability and maintenance are not assured.
 the IP address is TCP: `137.184.101.250:8087`
 
 - download the configuration [here](https://drive.google.com/file/d/1IK1LfPN13EWikHaMyOuDDwIerNGz-Wli/view?usp=sharing)
@@ -100,9 +112,7 @@ TAKFreeServer uses a MVC pattern, the concept of a [COT (Cursor On Target)](http
 
 ## Donate
 
-The FTS team is working daily on the development of an open and free solution. We plan to do more than simply replicate the functionalities of the legacy TAK server, our road map includes integration with open source systems like LORA's Meshtastic, porting it to Android, having an open API, and much more.
-
-We are doing it for free because we believe that donating personal time to a cause is an endeavour that is worthy per-se, However, we are also spending our own time and money to:
+FTS was developed as an open and free solution through volunteer effort. Historically, contributors have invested their own time and money to:
 
 - Maintain a Public server and a test server
 - Invest in different technologies for R&D
